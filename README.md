@@ -6,7 +6,7 @@ Large-scale deployment of carbon capture and storage (CCS) technologies involves
 
 This study has received funding from the European Union "NextGenerationEU", Ministero dell'Università e della Ricerca (MUR) "Italiadomani" Piano Nazionale di Ripresa e Resilienza (PNRR), Mission 4, Research Project PRIN 2022 “Predictive forecasting and risk assessment for CO2 transport in pipelines”, MUR code: 20229JPN53; CUP code: J53D2300200_0006, PI Valentina Ciriello.
 
-# CITATION
+# Citation
 
 If you use this repository in your research, please cite:
 
